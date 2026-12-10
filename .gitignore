@@ -1,0 +1,8 @@
+node_modules/
+frontend/node_modules/
+backend/node_modules/
+.env
+dist/git rm -r --cached frontend/node_modules
+git add .
+git commit -m "Remove node_modules from repository"
+git push -u origin main
